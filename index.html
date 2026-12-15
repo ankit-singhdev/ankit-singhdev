@@ -4,7 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ankit Singh</title>
-<meta name="claude:search" content="A personal portfolio website for a software engineer working with .NET, Angular and Azure, written in a friendly first-person voice. Visitors read about the person, flip through past jobs, filter a toolbox of skills and copy contact details. The work section pins in place and flips through each company as you scroll. It looks hand-made, like a notebook or scrapbook, with a taped polaroid photo, sticky notes, handwritten notes and highlighter marks.">
+<meta name="claude:search" content="A personal portfolio website for a software engineer working with .NET, Angular and Azure, written in a friendly first-person voice. Visitors read about the person, flip through past jobs, read short case studies, filter a toolbox of skills, download a resume and copy contact details. The work section pins in place and flips through each company as you scroll. It looks hand-made, like a notebook or scrapbook, with a taped polaroid photo, sticky notes, handwritten notes and highlighter marks.">
+<meta name="description" content="Ankit Singh is a Senior Software Engineer (SDE II at S&amp;P Global) building secure, fast enterprise web apps with .NET Core, C#, Angular and Azure. 5.5+ years of experience, M.Tech in AI &amp; ML at BITS Pilani.">
+<meta name="author" content="Ankit Singh">
+<meta name="theme-color" content="#fdfcf8">
+<link rel="canonical" href="https://ankit-singhdev.github.io/ankit-singhdev/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231b1b1f'/%3E%3Ctext x='27' y='48' text-anchor='middle' font-family='Georgia,serif' font-size='46' fill='%23fdfcf8'%3EA%3C/text%3E%3Ccircle cx='50' cy='45' r='5' fill='%238ea5ff'/%3E%3C/svg%3E">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Ankit Singh">
+<meta property="og:title" content="Ankit Singh · Senior Software Engineer">
+<meta property="og:description" content="I build secure, fast enterprise web apps with .NET Core, C#, Angular and Azure. SDE II at S&amp;P Global, M.Tech in AI &amp; ML at BITS Pilani.">
+<meta property="og:url" content="https://ankit-singhdev.github.io/ankit-singhdev/">
+<meta property="og:image" content="https://ankit-singhdev.github.io/ankit-singhdev/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Ankit Singh, Senior Software Engineer, with a polaroid photo">
+<meta property="profile:first_name" content="Ankit">
+<meta property="profile:last_name" content="Singh">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ankit Singh · Senior Software Engineer">
+<meta name="twitter:description" content="Secure, fast enterprise web apps with .NET Core, C#, Angular and Azure.">
+<meta name="twitter:image" content="https://ankit-singhdev.github.io/ankit-singhdev/og.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ankit Singh","jobTitle":"Software Development Engineer II","worksFor":{"@type":"Organization","name":"S&P Global"},"url":"https://ankit-singhdev.github.io/ankit-singhdev/","image":"https://ankit-singhdev.github.io/ankit-singhdev/photo.jpg","sameAs":["https://www.linkedin.com/in/dev-ankitsingh","https://github.com/ankit-singhdev"],"address":{"@type":"PostalAddress","addressLocality":"Mirzapur","addressRegion":"Uttar Pradesh","addressCountry":"IN"},"alumniOf":[{"@type":"CollegeOrUniversity","name":"Galgotias College of Engineering and Technology"},{"@type":"CollegeOrUniversity","name":"Birla Institute of Technology and Science, Pilani"}],"knowsAbout":[".NET Core","C#","Angular","Microsoft Azure","Microservices","Application security","Kubernetes","LLM integration"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
@@ -40,6 +64,9 @@ section{padding-block:clamp(64px,9vw,120px)}
 .shead .hand{transform:rotate(-2deg);transform-origin:left;width:max-content;max-width:100%}
 .lede{color:var(--mute);max-width:58ch}
 
+.skip{position:absolute;left:12px;top:-60px;z-index:30;padding:10px 16px;background:var(--ink);color:var(--paper);border-radius:8px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* nav */
 #prog{position:fixed;top:0;left:0;height:3px;width:100%;background:var(--pen);transform-origin:0 50%;transform:scaleX(0);z-index:20}
 .nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1.5px solid transparent;transition:border-color .3s}
@@ -85,7 +112,7 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .pol{position:relative;background:#fff;padding:14px 14px 64px;border-radius:3px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px rgba(0,0,0,.16);transform:rotate(3deg);transition:transform .5s cubic-bezier(.2,.8,.2,1)}
 .pol:hover{transform:rotate(0deg) scale(1.02)}
 .pol .pic{aspect-ratio:4/5;background:#eceae3;overflow:hidden;display:grid;place-items:center}
-.pol img{width:100%;height:100%;object-fit:cover;display:block}
+.pol picture{display:contents}.pol img{width:100%;height:100%;object-fit:cover;display:block}
 .pol .ph{display:none;text-align:center;color:#6d6b63;font-size:15px}
 .pol .ph b{display:block;font-family:var(--serif);font-size:96px;font-weight:400;line-height:1;color:#1b1b1f}
 .pol.nophoto img{display:none}.pol.nophoto .ph{display:block}
@@ -197,6 +224,19 @@ svg.i{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-widt
 
 /* education */
 .edgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+/* case studies */
+.cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.case{display:flex;flex-direction:column;background:var(--card);border:1.5px solid var(--ink);border-radius:14px;padding:clamp(22px,3vw,32px);transition:transform .25s,box-shadow .25s}
+.case:hover{transform:translate(-3px,-3px);box-shadow:6px 6px 0 var(--ink)}
+.case>.hand{font-size:22px;transform:rotate(-2deg);transform-origin:left}
+.case h3{font-size:clamp(28px,3vw,36px);line-height:1.08;margin:6px 0 18px}
+.steps{flex:1}
+.step{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px dashed var(--rule)}
+.step span{font-family:var(--hand);font-size:22px;color:var(--pen);line-height:1.15}
+.step p{font-size:16px;line-height:1.55}
+.step b{font-weight:700}
+mark{background:linear-gradient(var(--hl),var(--hl)) no-repeat 0 88%/100% 42%;color:inherit;padding:0 2px}
+.case .tags{margin-top:16px}
 .idx{position:relative;padding:26px 24px 26px 42px;background-color:var(--card);background-image:linear-gradient(90deg,transparent 26px,light-dark(#f2a7a0,#6a3a36) 26px 27.5px,transparent 27.5px),repeating-linear-gradient(transparent 0 31px,var(--rule) 31px 32px);border:1px solid var(--rule);box-shadow:0 10px 24px rgba(0,0,0,.07);transition:transform .3s,box-shadow .3s;line-height:32px}
 .idx:nth-child(1){transform:rotate(-1deg)}.idx:nth-child(3){transform:rotate(1deg)}
 .idx:hover{transform:rotate(0) translateY(-5px);box-shadow:0 20px 36px rgba(0,0,0,.12)}
@@ -248,6 +288,7 @@ footer .hand{font-size:24px;transform:rotate(-2deg)}
  .co button::before{left:50%;top:auto;bottom:-7px;margin-left:-6px}
  .co button:hover{padding-left:14px}
  .edgrid{grid-template-columns:minmax(0,1fr)}
+ .cases{grid-template-columns:minmax(0,1fr)}
 }
 @media(max-width:560px){
  .say{display:none}
@@ -257,19 +298,21 @@ footer .hand{font-size:24px;transform:rotate(-2deg)}
  .photo{padding-bottom:0}
  .panel{box-shadow:4px 4px 0 var(--ink)}
  .cr{flex-wrap:wrap}
+ .step{grid-template-columns:minmax(0,1fr);gap:2px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.hl{background-size:100% 42%}.uline path,.note path,.circ path{stroke-dashoffset:0}}
 </style>
 </head>
 <body>
+<a class="skip" href="#about">Skip to content</a>
 <div id="prog"></div>
 
 <header class="nav" id="nav">
  <div class="wrap">
-  <a class="sig" href="#home">Ankit<b>.</b></a>
+  <a class="sig" href="#home" aria-label="Ankit Singh, back to top">Ankit<b>.</b></a>
   <nav class="links" aria-label="Sections">
    <span class="ind" id="ind" aria-hidden="true"><svg viewBox="0 0 100 8" preserveAspectRatio="none"><path d="M2 5c18-3 36-4 52-2s30 1 44-1"/></svg></span>
-   <a href="#about">About</a><a href="#work">Work</a><a href="#toolbox">Toolbox</a><a href="#school">School</a>
+   <a href="#about">About</a><a href="#work">Work</a><a href="#stories">Stories</a><a href="#toolbox">Toolbox</a><a href="#school">School</a>
   </nav>
   <a class="say" href="#contact">Say hello</a>
  </div>
@@ -286,14 +329,14 @@ footer .hand{font-size:24px;transform:rotate(-2deg)}
    <div class="btns">
     <a class="btn solid" href="#work">See my work</a>
     <a class="btn dlr" href="Ankit_Singh_Resume.pdf" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download resume</a>
-    <a class="tl" href="http://www.linkedin.com/in/dev-ankitsingh" target="_blank" rel="noopener">LinkedIn ↗</a>
+    <a class="tl" href="https://www.linkedin.com/in/dev-ankitsingh" target="_blank" rel="noopener">LinkedIn ↗<span class="sr"> (opens in a new tab)</span></a>
    </div>
    <p class="dlnote hand" aria-live="polite">PDF · 2 pages</p>
   </div>
   <div class="photo">
    <figure class="pol" id="pol" style="margin:0">
     <span class="tape"></span>
-    <div class="pic"><img id="me" src="photo.jpg" alt="Photo of Ankit Singh"><div class="ph"><b>AS</b>photo coming soon</div></div>
+    <div class="pic"><picture><source srcset="photo.webp" type="image/webp"><img id="me" src="photo.jpg" width="800" height="1000" fetchpriority="high" decoding="async" alt="Ankit Singh standing by a lake in a green and white checked shirt and glasses"></picture><div class="ph"><b>AS</b>photo coming soon</div></div>
     <figcaption>that’s me!</figcaption>
    </figure>
    <div class="note">
@@ -351,7 +394,55 @@ footer .hand{font-size:24px;transform:rotate(-2deg)}
  </div>
 </section>
 
-<section id="toolbox">
+<section id="stories">
+ <div class="wrap">
+  <div class="shead"><p class="hand">a closer look</p><h2>Four problems I <i>enjoyed</i> solving</h2><p class="lede">The short version of what was wrong, what I changed and what got better.</p></div>
+  <div class="cases">
+   <article class="case">
+    <p class="hand">S&amp;P Global</p>
+    <h3>Taking slow background work off the user’s path</h3>
+    <div class="steps">
+     <div class="step"><span>the problem</span><p>Background processing ran as Standard Tasks inside the app. As document workflows grew, that work added latency users could feel and was hard to scale reliably.</p></div>
+     <div class="step"><span>what I did</span><p>Redesigned it around a <b>Worker-based architecture</b>, so jobs are handed off and run asynchronously, separate from what the user is waiting on.</p></div>
+     <div class="step res"><span>the result</span><p><mark>Lower user-facing latency</mark>, a more responsive app, and async work that scales and runs reliably.</p></div>
+    </div>
+    <div class="tags"><span>.NET Core</span><span>Worker services</span><span>Async processing</span></div>
+   </article>
+   <article class="case">
+    <p class="hand">Fareportal</p>
+    <h3>A booking API that does only what it needs to</h3>
+    <div class="steps">
+     <div class="step"><span>the problem</span><p>The booking API was doing extra work on every booking, including redundant API calls.</p></div>
+     <div class="step"><span>what I did</span><p>Went through the booking flow, <b>removed the redundant calls</b> and optimised what was left.</p></div>
+     <div class="step res"><span>the result</span><p><mark>20% better booking API performance</mark>, on the part of the product where speed matters most.</p></div>
+    </div>
+    <div class="tags"><span>C#</span><span>.NET</span><span>REST APIs</span></div>
+   </article>
+   <article class="case">
+    <p class="hand">Fareportal</p>
+    <h3>From .NET Core 3 on VMs to .NET 8 on Kubernetes</h3>
+    <div class="steps">
+     <div class="step"><span>the problem</span><p>Several systems were still on .NET Core 3 and ran on virtual machines, which made them harder to maintain and to monitor.</p></div>
+     <div class="step"><span>what I did</span><p>Migrated multiple systems to <b>.NET 8</b>, and moved applications from VMs to <b>Kubernetes</b> with console logging that feeds <b>Grafana</b>.</p></div>
+     <div class="step res"><span>the result</span><p><mark>Better uptime and maintainability</mark>, and clear monitoring in Grafana.</p></div>
+    </div>
+    <div class="tags"><span>.NET 8</span><span>Kubernetes</span><span>Grafana</span></div>
+   </article>
+   <article class="case">
+    <p class="hand">S&amp;P Global</p>
+    <h3>Clearing security findings properly, not just quickly</h3>
+    <div class="steps">
+     <div class="step"><span>the problem</span><p>CodeQL, Fortify, Mend and Dependabot flagged vulnerabilities, a mix of real issues and false positives that all needed a decision.</p></div>
+     <div class="step"><span>what I did</span><p>Triaged each finding, wrote <b>secure code fixes</b>, upgraded dependencies and added <b>CSP policies, secure model binding and input validation</b>. Claude Code and Copilot sped up the root-cause analysis.</p></div>
+     <div class="step res"><span>the result</span><p><mark>A hardened application</mark> in line with Secure SDLC and DevSecOps practice, and part of a 60% productivity gain.</p></div>
+    </div>
+    <div class="tags"><span>CodeQL</span><span>Fortify</span><span>Mend</span><span>Dependabot</span><span>DevSecOps</span></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="toolbox" style="background:var(--soft)">
  <div class="wrap">
   <div class="shead"><p class="hand">my toolbox</p><h2>Things I reach for <i>every day</i></h2><p class="lede">Filter by area. Where it applies, I’ve noted the company where I used it.</p></div>
   <div class="filt" id="filt" role="group" aria-label="Skill areas"></div>
@@ -381,9 +472,9 @@ footer .hand{font-size:24px;transform:rotate(-2deg)}
     <p class="dlnote hand" aria-live="polite"></p>
    </div>
    <div class="cl">
-    <div class="cr"><div><small>email</small><a href="mailto:5215447@gmail.com">5215447@gmail.com</a></div><button class="cp" data-v="5215447@gmail.com">Copy</button></div>
-    <div class="cr"><div><small>phone</small><a href="tel:+917068347584">+91 70683 47584</a></div><button class="cp" data-v="+917068347584">Copy</button></div>
-    <div class="cr"><div><small>linkedin</small><a href="http://www.linkedin.com/in/dev-ankitsingh" target="_blank" rel="noopener">linkedin.com/in/dev-ankitsingh</a></div><button class="cp" data-v="http://www.linkedin.com/in/dev-ankitsingh">Copy</button></div>
+    <div class="cr"><div><small>email</small><a href="mailto:5215447@gmail.com">5215447@gmail.com</a></div><button class="cp" data-v="5215447@gmail.com" aria-label="Copy email address">Copy</button></div>
+    <div class="cr"><div><small>phone</small><a href="tel:+917068347584">+91 70683 47584</a></div><button class="cp" data-v="+917068347584" aria-label="Copy phone number">Copy</button></div>
+    <div class="cr"><div><small>linkedin</small><a href="https://www.linkedin.com/in/dev-ankitsingh" target="_blank" rel="noopener">linkedin.com/in/dev-ankitsingh<span class="sr"> (opens in a new tab)</span></a></div><button class="cp" data-v="https://www.linkedin.com/in/dev-ankitsingh" aria-label="Copy LinkedIn link">Copy</button></div>
    </div>
   </div>
  </div>
@@ -585,7 +676,7 @@ function countUp(){
 setTimeout(()=>document.querySelector('.hero').classList.add('seen'),reduce?0:300);
 
 /* reveal on scroll */
-const els=[...document.querySelectorAll('.shead,.pull,.body,.sn,.side,.stack,.filt,.sgrid,.idx,.contact .big')];
+const els=[...document.querySelectorAll('.shead,.pull,.body,.sn,.side,.stack,.case,.filt,.sgrid,.idx,.contact .big')];
 const strip=$('strip');
 if(!reduce&&'IntersectionObserver' in window){
  els.forEach(el=>el.classList.add('rv'));
