@@ -4,7 +4,7 @@ I’m a software engineer from Mirzapur, India. For the last 5.5+ years I’ve b
 
 I care a lot about the unglamorous stuff: security fixes, fast APIs and code the next person can actually read.
 
-**[Portfolio](https://ankit-singh-iron.github.io/Ankit-Singh-iron/)** · **[LinkedIn](https://www.linkedin.com/in/dev-ankitsingh)** · **[Resume (PDF)](./Ankit_Singh_Resume.pdf)** · **Email:** 5215447@gmail.com
+**[Portfolio](https://ankit-singhdev.github.io/ankit-singhdev/)** · **[LinkedIn](https://www.linkedin.com/in/dev-ankitsingh)** · **[Resume (PDF)](./Ankit_Singh_Resume.pdf)** · **Email:** 5215447@gmail.com
 
 ---
 
